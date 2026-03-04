@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>News Cards</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins', sans-serif;
+}
+
+body{
+background:#000;
+color:#fff;
+}
+
+.news-section{
+padding:70px 80px;
+}
+
+/* Container */
+
+.news-container{
+display:flex;
+gap:35px;
+}
+
+/* Card */
+
+.news-card{
+width:25%;
+display:flex;
+flex-direction:column;
+cursor:pointer;
+}
+
+/* Image container */
+
+.news-image{
+overflow:hidden;
+border-radius:8px;
+margin-bottom:20px;
+}
+
+/* Image */
+
+.news-image img{
+width:100%;
+height:230px;
+object-fit:cover;
+transition:transform 0.5s ease;
+}
+
+/* Zoom effect */
+
+.news-card:hover img{
+transform:scale(1.08);
+}
+
+/* Title */
+
+.news-title{
+font-size:22px;
+line-height:1.4;
+font-weight:400;
+margin-bottom:20px;
+}
+
+/* First card underline */
+
+.news-card:first-child .news-title{
+text-decoration:underline;
+}
+
+/* Date */
+
+.news-date{
+font-size:15px;
+color:#9f9f9f;
+margin-top:auto;
+}
+
+.news-card:hover .news-title{
+text-decoration:underline;
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="news-section">
+
+<div class="news-container">
+
+<!-- CARD 1 -->
+<div class="news-card">
+
+<div class="news-image">
+<img src="https://images.unsplash.com/photo-1556741533-411cf82e4e2d">
+</div>
+
+<div class="news-title">
+Janata Sahakari Bank Selects TCS BaNCS™ to Power Next-Gen Banking Experience
+</div>
+
+<div class="news-date">02 Feb 2026</div>
+
+</div>
+
+
+<!-- CARD 2 -->
+<div class="news-card">
+
+<div class="news-image">
+<img src="https://images.unsplash.com/photo-1556745757-8d76bdb6984b">
+</div>
+
+<div class="news-title">
+TCS Global Study Identifies Critical Gaps in AI Adoption among Retailers
+</div>
+
+<div class="news-date">29 Jan 2026</div>
+
+</div>
+
+
+<!-- CARD 3 -->
+<div class="news-card">
+
+<div class="news-image">
+<img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b">
+</div>
+
+<div class="news-title">
+TCS Deepens its LATAM Reach with a New Brazil Campus; To Add 1,600 Jobs
+</div>
+
+<div class="news-date">27 Jan 2026</div>
+
+</div>
+
+
+<!-- CARD 4 -->
+<div class="news-card">
+
+<div class="news-image">
+<img src="https://media.istockphoto.com/id/2094337676/photo/diverse-team-working-together-in-modern-co-working-space.webp?a=1&b=1&s=612x612&w=0&k=20&c=FbH7i1I3oCXoRfZKFvGj3jMXnsljD8mPmDmvY4IxQuA=">
+</div>
+
+<div class="news-title">
+Kalmar Partners with TCS for Strategic AI-powered Transformation of its Enterprise IT Landscape
+</div>
+
+<div class="news-date">22 Jan 2026</div>
+
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>
